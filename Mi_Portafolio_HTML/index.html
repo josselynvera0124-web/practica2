@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Web</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f3ff;
+            color: #39304b;
+        }
+
+        header {
+            background: #8e6bbd;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        nav {
+            background: #704c9b;
+            padding: 17px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .contenido {
+            max-width: 1100px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        h2 {
+            color: #8058a9;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .contenedor {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #00000015;
+            text-align: center;
+        }
+
+        .tarjeta h3 {
+            color: #8058a9;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p {
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .boton {
+            display: inline-block;
+            background: #9671c2;
+            color: white;
+            text-decoration: none;
+            padding: 11px 18px;
+            border-radius: 8px;
+        }
+
+        .boton:hover {
+            background: #704c9b;
+        }
+
+        footer {
+            background: #704c9b;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Portafolio Web</h1>
+        <p>Mis prácticas y aprendizajes de HTML y CSS</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#practica2">Práctica 2</a>
+        <a href="#practica3">Práctica 3</a>
+    </nav>
+
+    <section class="contenido" id="inicio">
+        <h2>¡Bienvenidos a mi portafolio!</h2>
+        <p style="text-align:center; margin-bottom:35px;">
+            En este espacio presento los ejercicios que he realizado
+            durante mi aprendizaje de diseño y desarrollo web.
+        </p>
+
+        <h2 id="practica2">PRÁCTICA 2</h2>
+
+        <div class="contenedor">
+
+            <div class="tarjeta">
+                <h3>01. Inicio</h3>
+                <p>Mi primera página web y presentación inicial.</p>
+                <a href="practica2/index.html" class="boton">Ver ejercicio</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>02. Sobre mí</h3>
+                <p>Conoce mi información y mi carrera universitaria.</p>
+                <a href="practica2/sobre-mi.html" class="boton">Ver ejercicio</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>03. Contacto</h3>
+                <p>Mi página con formulario de contacto.</p>
+                <a href="practica2/contacto.html" class="boton">Ver ejercicio</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>04. Mi vida universitaria</h3>
+                <p>Mis intereses, pasatiempos y galería.</p>
+                <a href="practica2/uno.html" class="boton">Ver ejercicio</a>
+            </div>
+
+        </div>
+
+        <h2 id="practica3">PRÁCTICA 3</h2>
+
+        <div class="contenedor">
+
+            <div class="tarjeta">
+                <h3>01. Tarjeta de perfil</h3>
+                <p>Diseño de una tarjeta personal.</p>
+                <a href="practica3/ejercicio01.html" class="boton">Ver ejercicio</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>02. Barra de navegación</h3>
+                <p>Creación de un menú de navegación.</p>
+                <a href="practica3/ejercicio02.html" class="boton">Ver ejercicio</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>03. Planes de computación</h3>
+                <p>Diseño de una cuadrícula de productos o planes.</p>
+                <a href="practica3/ejercicio03.html" class="boton">Ver ejercicio</a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>04. Formulario de contacto</h3>
+                <p>Diseño de un formulario utilizando HTML.</p>
+                <a href="practica3/ejercicio04.html" class="boton">Ver ejercicio</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Mi Portafolio Web | 2026</p>
+    </footer>
+
+</body>
+</html>
